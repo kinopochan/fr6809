@@ -97,7 +97,7 @@ A program is loaded at `$1000` and starts there.
 
 ## Not here
 
-- The C compiler (an LLVM backend) is a separate repository
+- The C compiler (an LLVM backend) is a separate repository: [fr6809-llvm](https://github.com/kinopochan/fr6809-llvm)
 - The computer around it (screen, sound, SD card, BASIC) is not part of this repository
 
 ## License
@@ -118,6 +118,8 @@ MC6809 is a product of Motorola. This project is not related to them, and contai
 
 Verilator 5、gcc、Python 3 があれば、`sim/run.sh hello` で見本が動きます。全部の試験は `sim/run.sh` です。
 エミュレータは回路を見ずにデータシートから書いてあり、でたらめなプログラムを両方で走らせて、1 バイトの書き込みまで同じかを比べます。
+
+C コンパイラは別のリポジトリ [fr6809-llvm](https://github.com/kinopochan/fr6809-llvm) にあります。64KB を超えるプログラムや配列も、ふつうの C のまま動きます。
 
 ライセンスは [0BSD](LICENSE) です。好きに使ってください。表記も要りません。
 
